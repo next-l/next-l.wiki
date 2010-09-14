@@ -15,3 +15,20 @@ h2. "Enju Leaf":http://wiki.github.com/nabeta/enju_leaf
 * Rails 3で動作
 
 ほとんどの図書館ではEnju Leafが適しているはずです。
+
+h2. リポジトリの移行
+
+<pre>
+$ cd next-l
+$ vi .git/config
+</pre>
+
+変更前:
+<pre>
+  url = git@github.com:nabeta/next-l.git
+</pre>
+
+変更後:
+<pre>
+  url = git@github.com:nabeta/enju_root.git
+</pre>
