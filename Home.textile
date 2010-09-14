@@ -5,13 +5,13 @@ h1. Next-L Enju
 現在、Next-L Enjuには以下の2系統が存在します。
 
 h2. "Enju Root":http://wiki.github.com/nabeta/enju_root
-* Rails 2.3で動作
-* FRBRの詳細な実装
 * 総合目録の提供のためのシステム
+* FRBRの詳細な実装
+* Rails 2.3で動作
 
 h2. "Enju Leaf":http://wiki.github.com/nabeta/enju_leaf
-* Rails 3で動作
-* FRBRの簡略化された実装
 * 各図書館の業務のためのシステム
+* FRBRの簡略化された実装
+* Rails 3で動作
 
 ほとんどの図書館ではEnju Leafが適しているはずです。
