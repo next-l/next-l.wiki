@@ -1,1 +1,13 @@
-Welcome to the next-l wiki!
+このプロジェクトは改名されました。
+
+*"Enju Root":http://wiki.github.com/nabeta/enju_root.git
+-Rails 2.3で動作
+-FRBRの詳細な実装
+-総合目録の提供のためのシステム
+
+*"Enju Leaf":http://wiki.github.com/nabeta/enju_leaf.git
+-Rails 3で動作
+-FRBRの簡略化された実装
+-各図書館の業務のためのシステム
+
+ほとんどの図書館ではEnju Leafが適しているはずです。
