@@ -23,10 +23,10 @@ $ vi .git/config
 
 変更前:
 <pre>
-  url = git@github.com:nabeta/next-l.git
+  url = git://github.com/nabeta/next-l.git
 </pre>
 
 変更後:
 <pre>
-  url = git@github.com:nabeta/enju_root.git
+  url = git://github.com/nabeta/enju_root.git
 </pre>
