@@ -26,20 +26,3 @@ h2. 比較表
 |書誌管理|○(FRBR)|○|×|
 |貸出管理|×|○|×|
 |件名管理|○|○|×|
-
-h2. リポジトリの移行
-
-<pre>
-$ cd next-l
-$ vi .git/config
-</pre>
-
-変更前:
-<pre>
-  url = git://github.com/nabeta/next-l.git
-</pre>
-
-変更後:
-<pre>
-  url = git://github.com/nabeta/enju_root.git
-</pre>
