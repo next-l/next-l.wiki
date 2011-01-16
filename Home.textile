@@ -23,9 +23,9 @@ h2. 比較表
 ||"Root":http://wiki.github.com/nabeta/enju_root|"Leaf":http://wiki.github.com/nabeta/enju_leaf|"Flower":http://wiki.github.com/nabeta/enju_leaf|
 |想定している用途|総合目録用|各図書館の業務用|資料検索|
 |FRBRの実装|できるだけ詳細・忠実|簡略|書誌管理システムによる|
-|書誌管理|あり（FRBR, 複雑）|あり（簡易）|なし|
-|貸出管理|なし|あり|なし|
-|件名管理|あり|あり|なし|
+|書誌管理|○(FRBR)|○|×|
+|貸出管理|×|○|×|
+|件名管理|○|○|×|
 
 h2. リポジトリの移行
 
