@@ -1,0 +1,17 @@
+module|current build status
+------|------
+enju_biblio|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=master)](http://travis-ci.org/next-l/enju_biblio)
+enju_bookmark|[![Build Status](https://secure.travis-ci.org/nabeta/enju_bookmark.png?branch=master)](http://travis-ci.org/nabeta/enju_bookmark)
+enju_circulation|[![Build Status](https://secure.travis-ci.org/nabeta/enju_circulation.png?branch=master)](http://travis-ci.org/nabeta/enju_circulation)
+enju_event|[![Build Status](https://secure.travis-ci.org/nabeta/enju_event.png?branch=master)](http://travis-ci.org/nabeta/enju_event)
+enju_inter_library_loan|[![Build Status](https://secure.travis-ci.org/nabeta/enju_inter_library_loan.png?branch=master)](http://travis-ci.org/nabeta/enju_inter_library_loan)
+enju_inventory|[![Build Status](https://secure.travis-ci.org/nabeta/enju_inventory.png?branch=master)](http://travis-ci.org/nabeta/enju_inventory)
+enju_library|[![Build Status](https://secure.travis-ci.org/next-l/enju_library.png?branch=master)](http://travis-ci.org/next-l/enju_library)
+enju_oai|[![Build Status](https://secure.travis-ci.org/nabeta/enju_oai.png?branch=master)](http://travis-ci.org/nabeta/enju_oai)
+enju_purchase_request|[![Build Status](https://secure.travis-ci.org/nabeta/enju_purchase_request.png?branch=master)](http://travis-ci.org/nabeta/enju_purchase_request)
+enju_message|[![Build Status](https://secure.travis-ci.org/nabeta/enju_message.png?branch=master)](http://travis-ci.org/nabeta/enju_message)
+enju_ndl|[![Build Status](https://secure.travis-ci.org/nabeta/enju_ndl.png?branch=master)](http://travis-ci.org/nabeta/enju_ndl)
+enju_news|[![Build Status](https://secure.travis-ci.org/nabeta/enju_news.png?branch=master)](http://travis-ci.org/nabeta/enju_news)
+enju_question|[![Build Status](https://secure.travis-ci.org/nabeta/enju_question.png?branch=master)](http://travis-ci.org/nabeta/enju_question)
+enju_resource_merge|[![Build Status](https://secure.travis-ci.org/nabeta/enju_resource_merge.png?branch=master)](http://travis-ci.org/nabeta/enju_resource_merge)
+enju_subject|[![Build Status](https://secure.travis-ci.org/nabeta/enju_subject.png?branch=master)](http://travis-ci.org/nabeta/enju_subject)
