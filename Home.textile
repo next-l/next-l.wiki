@@ -18,7 +18,7 @@ h2. "Enju Flower":https://github.com/nabeta/enju_flower/wiki
 
 h2. 比較表
 
-||"Root":https://github.com/nabeta/enju_root|"Leaf":https://github.com/nabeta/enju_leaf|"Flower":https://github.com/nabeta/enju_flower|
+||"enju_root":https://github.com/nabeta/enju_root|"enju_leaf":https://github.com/nabeta/enju_leaf|"enju_flower":https://github.com/nabeta/enju_flower|
 |想定している用途|総合目録用|各図書館の業務用|資料検索|
 |FRBRの実装|できるだけ詳細・忠実|簡略|書誌管理システムによる|
 |書誌管理|○(FRBR)|○|×|
