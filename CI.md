@@ -9,6 +9,7 @@ module|current build status
 [enju_library](https://github.com/nabeta/enju_library)|[![Build Status](https://secure.travis-ci.org/next-l/enju_library.png?branch=master)](http://travis-ci.org/next-l/enju_library)
 [enju_oai](https://github.com/nabeta/enju_oai)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_oai.png?branch=master)](http://travis-ci.org/nabeta/enju_oai)
 [enju_purchase_request](https://github.com/nabeta/enju_purchase_request)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_purchase_request.png?branch=master)](http://travis-ci.org/nabeta/enju_purchase_request)
+[enju_manifestation_viewer](https://github.com/nabeta/enju_manifestation_viewer)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_manifestation_viewer.png?branch=master)](http://travis-ci.org/nabeta/enju_manifestation_viewer)
 [enju_message](https://github.com/nabeta/enju_message)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_message.png?branch=master)](http://travis-ci.org/nabeta/enju_message)
 [enju_ndl](https://github.com/nabeta/enju_ndl)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_ndl.png?branch=master)](http://travis-ci.org/nabeta/enju_ndl)
 [enju_news](https://github.com/nabeta/enju_news)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_news.png?branch=master)](http://travis-ci.org/nabeta/enju_news)
