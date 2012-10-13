@@ -1,6 +1,6 @@
 module|current build status
 ------|------
-[enju_biblio](https://github.com/nabeta/enju_biblio)|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=master)](http://travis-ci.org/next-l/enju_biblio)
+[enju_biblio](https://github.com/next-l/enju_biblio)|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=master)](http://travis-ci.org/next-l/enju_biblio)
 [enju_bookmark](https://github.com/nabeta/enju_bookmark)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_bookmark.png?branch=master)](http://travis-ci.org/nabeta/enju_bookmark)
 [enju_circulation](https://github.com/nabeta/enju_circulation)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_circulation.png?branch=master)](http://travis-ci.org/nabeta/enju_circulation)
 [enju_event](https://github.com/nabeta/enju_event)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_event.png?branch=master)](http://travis-ci.org/nabeta/enju_event)
