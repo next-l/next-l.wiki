@@ -13,6 +13,7 @@ module|current build status
 [enju_message](https://github.com/nabeta/enju_message)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_message.png?branch=master)](http://travis-ci.org/nabeta/enju_message)
 [enju_ndl](https://github.com/nabeta/enju_ndl)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_ndl.png?branch=master)](http://travis-ci.org/nabeta/enju_ndl)
 [enju_news](https://github.com/nabeta/enju_news)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_news.png?branch=master)](http://travis-ci.org/nabeta/enju_news)
+[enju_nii](https://github.com/nabeta/enju_nii)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_nii.png?branch=master)](http://travis-ci.org/nabeta/enju_nii)
 [enju_question](https://github.com/nabeta/enju_question)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_question.png?branch=master)](http://travis-ci.org/nabeta/enju_question)
 [enju_resource_merge](https://github.com/nabeta/enju_resource_merge)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_resource_merge.png?branch=master)](http://travis-ci.org/nabeta/enju_resource_merge)
 [enju_subject](https://github.com/nabeta/enju_subject)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_subject.png?branch=master)](http://travis-ci.org/nabeta/enju_subject)
