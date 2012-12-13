@@ -1,6 +1,7 @@
 module|current build status
 ------|------
 [enju_biblio](https://github.com/next-l/enju_biblio)|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=master)](http://travis-ci.org/next-l/enju_biblio)
+[enju_book_jacket](https://github.com/nabeta/enju_book_jacket)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_book_jacket.png?branch=master)](http://travis-ci.org/nabeta/enju_book_jacket)
 [enju_bookmark](https://github.com/nabeta/enju_bookmark)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_bookmark.png?branch=master)](http://travis-ci.org/nabeta/enju_bookmark)
 [enju_circulation](https://github.com/nabeta/enju_circulation)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_circulation.png?branch=master)](http://travis-ci.org/nabeta/enju_circulation)
 [enju_event](https://github.com/nabeta/enju_event)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_event.png?branch=master)](http://travis-ci.org/nabeta/enju_event)
@@ -16,4 +17,5 @@ module|current build status
 [enju_nii](https://github.com/nabeta/enju_nii)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_nii.png?branch=master)](http://travis-ci.org/nabeta/enju_nii)
 [enju_question](https://github.com/nabeta/enju_question)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_question.png?branch=master)](http://travis-ci.org/nabeta/enju_question)
 [enju_resource_merge](https://github.com/nabeta/enju_resource_merge)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_resource_merge.png?branch=master)](http://travis-ci.org/nabeta/enju_resource_merge)
-[enju_search_log](https://github.com/nabeta/enju_search_log)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_search_log.png?branch=master)](http://travis-ci.org/nabeta/enju_search_log)[enju_search_log](https://github.com/nabeta/enju_subject)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_subject.png?branch=master)](http://travis-ci.org/nabeta/enju_subject)
+[enju_search_log](https://github.com/nabeta/enju_search_log)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_search_log.png?branch=master)](http://travis-ci.org/nabeta/enju_search_log)
+[enju_subject](https://github.com/nabeta/enju_subject)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_subject.png?branch=master)](http://travis-ci.org/nabeta/enju_subject)
