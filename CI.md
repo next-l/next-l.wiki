@@ -4,6 +4,7 @@ module|current build status
 [enju_book_jacket](https://github.com/nabeta/enju_book_jacket)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_book_jacket.png?branch=master)](http://travis-ci.org/nabeta/enju_book_jacket)
 [enju_bookmark](https://github.com/nabeta/enju_bookmark)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_bookmark.png?branch=master)](http://travis-ci.org/nabeta/enju_bookmark)
 [enju_circulation](https://github.com/nabeta/enju_circulation)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_circulation.png?branch=master)](http://travis-ci.org/nabeta/enju_circulation)
+[enju_export](https://github.com/next-l/enju_export)|[![Build Status](https://secure.travis-ci.org/next-l/enju_export.png?branch=master)](http://travis-ci.org/next-l/enju_export)
 [enju_event](https://github.com/nabeta/enju_event)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_event.png?branch=master)](http://travis-ci.org/nabeta/enju_event)
 [enju_inter_library_loan](https://github.com/nabeta/enju_inter_library_loan)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_inter_library_loan.png?branch=master)](http://travis-ci.org/nabeta/enju_inter_library_loan)
 [enju_inventory](https://github.com/nabeta/enju_inventory)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_inventory.png?branch=master)](http://travis-ci.org/nabeta/enju_inventory)
