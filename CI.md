@@ -6,6 +6,7 @@ module|current build status
 [enju_circulation （貸出管理）](https://github.com/next-l/enju_circulation)|[![Build Status](https://secure.travis-ci.org/next-l/enju_circulation.png?branch=master)](http://travis-ci.org/next-l/enju_circulation)
 [enju_export （エクスポート）](https://github.com/next-l/enju_export)|[![Build Status](https://secure.travis-ci.org/next-l/enju_export.png?branch=master)](http://travis-ci.org/next-l/enju_export)
 [enju_event （催し物管理）](https://github.com/next-l/enju_event)|[![Build Status](https://secure.travis-ci.org/next-l/enju_event.png?branch=master)](http://travis-ci.org/next-l/enju_event)
+[enju_flower （検索UI）](https://github.com/next-l/enju_flower)|[![Build Status](https://secure.travis-ci.org/next-l/enju_flower.png?branch=master)](http://travis-ci.org/next-l/enju_flower)
 [enju_inter_library_loan （相互貸借）](https://github.com/next-l/enju_inter_library_loan)|[![Build Status](https://secure.travis-ci.org/next-l/enju_inter_library_loan.png?branch=master)](http://travis-ci.org/next-l/enju_inter_library_loan)
 [enju_inventory （蔵書点検）](https://github.com/next-l/enju_inventory)|[![Build Status](https://secure.travis-ci.org/next-l/enju_inventory.png?branch=master)](http://travis-ci.org/next-l/enju_inventory)
 [enju_library （図書館管理）](https://github.com/next-l/enju_library)|[![Build Status](https://secure.travis-ci.org/next-l/enju_library.png?branch=master)](http://travis-ci.org/next-l/enju_library)
