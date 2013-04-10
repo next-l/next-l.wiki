@@ -1,6 +1,6 @@
 module|current build status
 ------|------
-[enju_leaf （本体）](https://github.com/nabeta/enju_leaf)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_leaf.png?branch=master)](http://travis-ci.org/nabeta/enju_leaf)
+[enju_leaf （本体）](https://github.com/nabeta/enju_leaf)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_leaf.png?branch=gem)](http://travis-ci.org/nabeta/enju_leaf)
 [enju_biblio （書誌管理）](https://github.com/next-l/enju_biblio)|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=master)](http://travis-ci.org/next-l/enju_biblio)
 [enju_book_jacket （書影表示）](https://github.com/next-l/enju_book_jacket)|[![Build Status](https://secure.travis-ci.org/next-l/enju_book_jacket.png?branch=master)](http://travis-ci.org/next-l/enju_book_jacket)
 [enju_bookmark （ブックマーク）](https://github.com/next-l/enju_bookmark)|[![Build Status](https://secure.travis-ci.org/next-l/enju_bookmark.png?branch=master)](http://travis-ci.org/next-l/enju_bookmark)
