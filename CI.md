@@ -1,8 +1,7 @@
 module|current build status|dependency status
 ------|------|-----
 [enju_leaf （本体）](https://github.com/nabeta/enju_leaf)|[![Build Status](https://secure.travis-ci.org/nabeta/enju_leaf.png?branch=gem)](http://travis-ci.org/nabeta/enju_leaf)|
-[enju_biblio （書誌管理）](https://github.com/next-l/enju_biblio)|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=master)](http://travis-ci.org/next-l/enju_biblio)
-[enju_book_jacket （書影表示）](https://github.com/next-l/enju_book_jacket)|[![Build Status](https://secure.travis-ci.org/next-l/enju_book_jacket.png?branch=master)](http://travis-ci.org/next-l/enju_book_jacket)
+[enju_biblio （書誌管理）](https://github.com/next-l/enju_biblio)|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=master)](http://travis-ci.org/next-l/enju_biblio)|[![Dependency Status](https://gemnasium.com/next-l/enju_biblio.png)](https://gemnasium.com/next-l/enju_biblio)
 [enju_bookmark （ブックマーク）](https://github.com/next-l/enju_bookmark)|[![Build Status](https://secure.travis-ci.org/next-l/enju_bookmark.png?branch=master)](http://travis-ci.org/next-l/enju_bookmark)
 [enju_circulation （貸出管理）](https://github.com/next-l/enju_circulation)|[![Build Status](https://secure.travis-ci.org/next-l/enju_circulation.png?branch=master)](http://travis-ci.org/next-l/enju_circulation)|[![Dependency Status](https://gemnasium.com/next-l/enju_circulation.png)](https://gemnasium.com/next-l/enju_circulation)
 [enju_export （エクスポート）](https://github.com/next-l/enju_export)|[![Build Status](https://secure.travis-ci.org/next-l/enju_export.png?branch=master)](http://travis-ci.org/next-l/enju_export)
