@@ -1,9 +1,9 @@
-module|current build status|dependency status
+module|current build status|coverage
 ------|------|-----
-[enju_leaf （本体）](https://github.com/next-l/enju_leaf)|[![Build Status](https://secure.travis-ci.org/next-l/enju_leaf.png?branch=1.1)](http://travis-ci.org/next-l/enju_leaf)|
-[enju_biblio （書誌管理）](https://github.com/next-l/enju_biblio)|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=1.1)](http://travis-ci.org/next-l/enju_biblio)|[![Dependency Status](https://gemnasium.com/next-l/enju_biblio.png)](https://gemnasium.com/next-l/enju_biblio)
+[enju_leaf （本体）](https://github.com/next-l/enju_leaf)|[![Coverage Status](https://coveralls.io/repos/next-l/enju_leaf/badge.png?branch=1.1)](https://coveralls.io/r/next-l/enju_leaf?branch=1.1)|
+[enju_biblio （書誌管理）](https://github.com/next-l/enju_biblio)|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.png?branch=1.1)](http://travis-ci.org/next-l/enju_biblio)|[![Coverage Status](https://coveralls.io/repos/next-l/enju_biblio/badge.png?branch=1.1)](https://coveralls.io/r/next-l/enju_biblio?branch=1.1)
 [enju_bookmark （ブックマーク）](https://github.com/next-l/enju_bookmark)|[![Build Status](https://secure.travis-ci.org/next-l/enju_bookmark.png?branch=1.1)](http://travis-ci.org/next-l/enju_bookmark)
-[enju_circulation （貸出管理）](https://github.com/next-l/enju_circulation)|[![Build Status](https://secure.travis-ci.org/next-l/enju_circulation.png?branch=1.1)](http://travis-ci.org/next-l/enju_circulation)|[![Dependency Status](https://gemnasium.com/next-l/enju_circulation.png)](https://gemnasium.com/next-l/enju_circulation)
+[enju_circulation （貸出管理）](https://github.com/next-l/enju_circulation)|[![Build Status](https://secure.travis-ci.org/next-l/enju_circulation.png?branch=1.1)](http://travis-ci.org/next-l/enju_circulation)|[![Coverage Status](https://coveralls.io/repos/next-l/enju_circulation/badge.png?branch=1.1)](https://coveralls.io/r/next-l/enju_circulation?branch=1.1)
 [enju_event （催し物管理）](https://github.com/next-l/enju_event)|[![Build Status](https://secure.travis-ci.org/next-l/enju_event.png?branch=1.1)](http://travis-ci.org/next-l/enju_event)
 [enju_flower （検索UI）](https://github.com/next-l/enju_flower)|[![Build Status](https://secure.travis-ci.org/next-l/enju_flower.png?branch=1.1)](http://travis-ci.org/next-l/enju_flower)
 [enju_inter_library_loan （相互貸借）](https://github.com/next-l/enju_inter_library_loan)|[![Build Status](https://secure.travis-ci.org/next-l/enju_inter_library_loan.png?branch=1.1)](http://travis-ci.org/next-l/enju_inter_library_loan)
